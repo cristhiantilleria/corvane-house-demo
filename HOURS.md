@@ -10,4 +10,4 @@ Agent hours for the Corvane House demo (item 4 of the implementation package). T
 
 What the time covered: reading the spec, reading the Pexels License page, choosing and checking 11 photos, building the page and form, local checks, creating the repo and new Vercel project, preview deploy, Lighthouse runs (5 on the final preview), desktop and mobile screenshots, credits.
 
-Not counted: one wrong deploy to the production target that I took offline (see README of the report). Review rounds so far: 0.
+Not counted: one wrong deploy to the production target that I took offline (disclosed in the hand-off report). Review rounds so far: 0.
