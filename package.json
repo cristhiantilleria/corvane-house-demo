@@ -1,0 +1,15 @@
+{
+  "name": "corvane-house-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fictional venue inquiry page demo. Not a real venue.",
+  "scripts": {
+    "images": "node scripts/images.mjs",
+    "build": "node scripts/build.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/fraunces": "^5.2.0",
+    "@fontsource-variable/inter": "^5.2.0",
+    "sharp": "^0.34.0"
+  }
+}
