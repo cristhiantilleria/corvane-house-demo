@@ -109,8 +109,8 @@ ${packages.map(([n,t,g,inc])=>`<tr><th scope="row">${n}</th><td data-label="Time
 
 <section class="block inquire" id="inquire" aria-labelledby="iq-h"><div class="wrap inq-grid">
 <div class="inq-copy"><p class="eyebrow">05 · Request a tour</p><h2 id="iq-h" tabindex="-1">Three short steps.</h2>
-<p>Tell us about the event, your date and how flexible it is, then your guest count. We will offer tour times right after you submit.</p>
-<div class="slot" role="note"><b>Integration slot (mock)</b>A Tripleseat, Perfect Venue or HoneyBook inquiry embed would load here. Nothing is connected in this demo, and nothing you enter is sent anywhere.</div>
+<p>Tell us about the event, your date and how flexible it is, then your guest count. We will offer tour times right after you submit.</p></div>
+<div class="inq-side"><div class="slot" role="note"><b>Integration slot (mock)</b>A Tripleseat, Perfect Venue or HoneyBook inquiry embed would load here. Nothing is connected in this demo, and nothing you enter is sent anywhere.</div>
 ${evlog}</div>
 <form class="inq" id="inq" novalidate autocomplete="on" aria-labelledby="iq-h">
 <ol class="steps" id="steps" aria-label="Form progress"><li aria-current="step">1 · Event</li><li>2 · Date</li><li>3 · Guests</li></ol>
