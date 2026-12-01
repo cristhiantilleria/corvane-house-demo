@@ -36,7 +36,7 @@ with sync_playwright() as p:
         pg.fill('#f-guests','96'); pg.click('label.choice:has(input[name=budget][value="I have some room to move"])')
         pg.screenshot(path=f'{out}/{name}-07-form-step3.png')
         pg.wait_for_timeout(4200)
-        pg.click('button[type=submit]'); pg.wait_for_url('**/confirmation/'); pg.wait_for_timeout(500)
+        pg.click('button[type=submit]'); pg.wait_for_url('**/confirmation*'); pg.wait_for_timeout(500)
         pg.screenshot(path=f'{out}/{name}-08-confirmation.png',full_page=True)
         pg.click('#slots label:nth-child(2)'); pg.click('#slotform button'); pg.wait_for_timeout(300)
         pg.screenshot(path=f'{out}/{name}-09-confirmation-slot-held.png',full_page=True)
